@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE data SYSTEM "http://www.woltlab.com/DTDs/headerMenu.dtd">
+<data>
+    <import>
+        <pagemenuitem name="wcf.header.menu.minecraft">
+            <icon>minecraftM.png</icon>
+            <link>index.php?page=Minecraft</link>
+            <showorder>100</showorder>
+        </pagemenuitem>
+    </import>
+</data>

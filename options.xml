@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE data SYSTEM "http://www.woltlab.com/DTDs/options.dtd">
+<data>
+    <import>
+        <categories>
+            <category name="minecraft.hidden">
+                <parent>general</parent>
+            </category>
+            <category name="board.index.minecraft">
+                <parent>board.index</parent>
+            </category>
+        </categories>
+        <options>
+            <option name="minecraft_server_enable">
+                <categoryname>minecraft.hidden</categoryname>
+                <optiontype>boolean</optiontype>
+                <defaultvalue>1</defaultvalue>
+                <hidden>1</hidden>
+            </option>
+            <option name="minecraft_server_name">
+                <categoryname>minecraft.hidden</categoryname>
+                <optiontype>text</optiontype>
+                <defaultvalue>Minecraft Server</defaultvalue>
+                <hidden>1</hidden>
+            </option>
+            <option name="minecraft_server_ip">
+                <categoryname>minecraft.hidden</categoryname>
+                <optiontype>text</optiontype>
+                <defaultvalue>play.deinserver.de</defaultvalue>
+                <hidden>1</hidden>
+            </option>
+            <option name="minecraft_record_players">
+                <categoryname>minecraft.hidden</categoryname>
+                <optiontype>integer</optiontype>
+                <defaultvalue>0</defaultvalue>
+                <hidden>1</hidden>
+            </option>
+            <option name="minecraft_record_date">
+                <categoryname>minecraft.hidden</categoryname>
+                <optiontype>integer</optiontype>
+                <defaultvalue>0</defaultvalue>
+                <hidden>1</hidden>
+            </option>
+            <option name="index_enable_minecraft_stats">
+                <categoryname>board.index.general</categoryname>
+                <optiontype>boolean</optiontype>
+                <defaultvalue>1</defaultvalue>
+            </option>
+        </options>
+    </import>
+</data>

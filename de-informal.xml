@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE language SYSTEM "http://www.woltlab.com/DTDs/language.dtd">
+<language languagecode="de-informal">
+    <category name="wcf.acp.menu">
+        <item name="wcf.acp.menu.link.content.minecraft"><![CDATA[Minecraft]]></item>
+        <item name="wcf.acp.menu.link.content.minecraft.settings"><![CDATA[Einstellungen]]></item>
+    </category>
+    <category name="wcf.acp.option">
+        <item name="wcf.acp.option.category.minecraft.hidden"><![CDATA[Minecraft]]></item>
+        <item name="wcf.acp.option.minecraft_server_enable"><![CDATA[Status-Box aktivieren]]></item>
+        <item name="wcf.acp.option.minecraft_server_name"><![CDATA[Anzeigename des Servers]]></item>
+        <item name="wcf.acp.option.minecraft_server_ip"><![CDATA[Server IP-Adresse]]></item>
+        <item name="wcf.acp.option.index_enable_minecraft_stats"><![CDATA[Spieler-Online-Liste des Minecraft-Servers anzeigen]]></item>
+        <item name="wcf.acp.option.index_enable_minecraft_stats.description"><![CDATA[Sollen die Spieler auf der normalen Foren-Startseite angezeigt werden?]]></item>
+    </category>
+    <category name="wcf.header.menu">
+        <item name="wcf.header.menu.minecraft"><![CDATA[Minecraft]]></item>
+    </category>
+    <category name="wbb.minecraft">
+        <item name="wbb.minecraft.usersOnline.single"><![CDATA[Zur Zeit ist 1 Spieler online.]]></item>
+        <item name="wbb.minecraft.usersOnline.multiple"><![CDATA[Zur Zeit sind {@$mcIndexStatus.players.online} Spieler online.]]></item>
+    </category>
+</language>

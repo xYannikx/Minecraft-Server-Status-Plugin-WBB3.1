@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE data SYSTEM "http://www.woltlab.com/DTDs/acpMenu.dtd">
+<data>
+    <import>
+        <acpmenuitem name="wcf.acp.menu.link.content.minecraft">
+            <parent>wcf.acp.menu.link.content</parent>
+            <showorder>100</showorder>
+        </acpmenuitem>
+        <acpmenuitem name="wcf.acp.menu.link.content.minecraft.settings">
+            <parent>wcf.acp.menu.link.content.minecraft</parent>
+            <link>index.php?form=MinecraftSettings</link>
+            <icon>icon/minecraftM.png</icon>
+            <showorder>1</showorder>
+            <permissions>admin.board.canEditBoard</permissions>
+        </acpmenuitem>
+    </import>
+</data>
