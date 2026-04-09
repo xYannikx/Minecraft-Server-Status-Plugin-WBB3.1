@@ -28,3 +28,9 @@ Damit das Plugin vollständig installiert und genutzt werden kann, müssen folge
 ## Konfiguration
 
 Alle Einstellungen zum Plugin findest du im ACP. Dort kannst du die Server-IP und einen Anzeigenamen eintragen, damit das Forum und die Portalbox die Daten deines Minecraft-Servers korrekt abrufen und darstellen können.
+
+---
+
+## Credits
+- **Creator:** [xYannikx](https://github.com/xYannikx)
+- **License:** MIT License
